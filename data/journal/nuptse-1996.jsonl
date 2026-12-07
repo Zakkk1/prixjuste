@@ -24,3 +24,5 @@
 {"ts":"2026-12-05T14:47:00","lien":"https://www.jdsports.fr/product/noir-the-north-face-veste-nuptse-1996/19709092_jdsportsfr/","action":"direct","statut":"ok","detail":"350.00 €"}
 {"ts":"2026-12-06T14:59:27","lien":"https://www.zalando.fr/the-north-face-1996-retro-nuptse-jacket-doudoune-black-th321u01e-q12.html#taille=M","action":"direct","statut":"erreur","detail":"TimeoutError('The read operation timed out')"}
 {"ts":"2026-12-06T14:59:33","lien":"https://www.jdsports.fr/product/noir-the-north-face-veste-nuptse-1996/19709092_jdsportsfr/","action":"direct","statut":"ok","detail":"350.00 €"}
+{"ts":"2026-12-07T17:20:04","lien":"https://www.zalando.fr/the-north-face-1996-retro-nuptse-jacket-doudoune-black-th321u01e-q12.html#taille=M","action":"direct","statut":"bloqué","detail":"robots.txt interdit cette page (ou le site bloque les robots)"}
+{"ts":"2026-12-07T17:20:11","lien":"https://www.jdsports.fr/product/noir-the-north-face-veste-nuptse-1996/19709092_jdsportsfr/","action":"direct","statut":"ok","detail":"350.00 €"}
